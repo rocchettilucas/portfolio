@@ -35,7 +35,7 @@ export const projects: Project[] = [
     // The home card keeps the hand shot; the spotlight gets the three screens the app is
     // actually made of — home, map, station detail — which only read at full column width.
     spotlightImage: "/projects/gasmap-trio.webp",
-    tech: ["React Native", "Expo", "FastAPI", "PostgreSQL / PostGIS", "Redis"],
+    tech: ["React Native", "Expo", "Fastify", "PostgreSQL / PostGIS", "Redis"],
     links: {
       site: "https://gasmap.ai",
       appStore: "https://apps.apple.com/ca/app/gasmap/id6789210117",
@@ -153,33 +153,32 @@ export type Role = {
 };
 export const experience: Role[] = [
   {
-    company: "Olivance Platforms",
-    short: "Olivance Platforms",
-    title: "Co-Founder & Software Engineer",
+    company: "GasMap.AI",
+    short: "GasMap.AI",
+    title: "Full-Stack Engineer & Co-Founder",
     dates: "Jun 2026 – present",
     site: "https://gasmap.ai",
     bullets: [
-      "Launched GasMap on iOS and Android — 200+ downloads across Ontario in the first month.",
-      "Built the React Native app and the FastAPI geospatial backend serving live prices for 3,000+ stations.",
-      "Cut initial map load from 17.7 s to 234 ms by reworking the station lookup — no schema change, no downtime.",
+      "Launched GasMap on iOS and Android — 1,000+ monthly active users across Ontario.",
+      "Built the React Native app and a Node.js/Fastify geospatial API on PostGIS and Redis covering 3,000+ stations.",
+      "Cut map price loads from 17.7 s to 234 ms with PostgreSQL indexes, and shrank price history 40x with daily rollups.",
     ],
   },
   {
     company: "PathwayR",
     short: "PathwayR",
-    title: "Software Developer",
+    title: "Software Developer Intern",
     dates: "Jan 2026 – Apr 2026",
     site: "https://pathwayr.com",
     bullets: [
-      "Built role-based registration for students, mentors and professors across five Canadian universities.",
-      "Added institutional-email verification, admin approval and role-specific onboarding.",
-      "Supported verified sign-up across 1,500+ professor profiles and a 500+ scholarship catalog.",
+      "Built the launch authentication and role-based access system, onboarding 500+ students and 1,500+ professors across five Canadian universities.",
+      "Implemented two verification paths in Python and Supabase PostgreSQL — university-record email checks and admin approval for mentor and professor access.",
     ],
   },
   {
     company: "City of Mississauga",
     short: "City of Mississauga",
-    title: "Operations Coordinator",
+    title: "Operations Coordinator II",
     dates: "Jun 2023 – present",
     bullets: [
       "Plan operations for 70+ events a year at the Mississauga Sports and Entertainment Centre.",
