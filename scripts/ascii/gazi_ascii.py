@@ -199,7 +199,10 @@ def sample(canvas, font_size, gamma=1.0, gain=1.0):
             if gain != 1.0:
                 bright = bright * gain
             bright = min(1.0, max(0.0, bright))
-            ch = CHARS[int(math.floor(bright * (len(CHARS) - 1)))]
+            # Floor at index 1 ("."): a cell inside the silhouette that sampled to the
+            # ramp's leading space would ship as a particle that paints nothing, and
+            # the darkest suit/hair pixels read as holes punched in the portrait.
+            ch = CHARS[max(1, int(math.floor(bright * (len(CHARS) - 1))))]
             alpha = 0.4 + bright * 0.6
             line.append(ch)
             hist[ch] += 1
